@@ -1,0 +1,363 @@
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(180deg, #e8f5e9, #d7f3df);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #355e3b;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+  background: linear-gradient(135deg, #8fd3a8, #6fcf97);
+  border-radius: 0 0 35px 35px;
+  padding: 45px 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 25px rgba(111, 207, 151, 0.25);
+}
+
+.header h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 20px;
+  opacity: 0.95;
+}
+
+/* =========================
+   CONTENEDOR
+========================= */
+
+.container {
+  width: 92%;
+  max-width: 1300px;
+  margin: 35px auto;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+
+.form {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 35px;
+  border-radius: 30px;
+  box-shadow: 0 12px 30px rgba(111, 207, 151, 0.18);
+  margin-bottom: 35px;
+  backdrop-filter: blur(8px);
+}
+
+.form h2,
+.list h2 {
+  color: #2f6d4f;
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+/* LABELS */
+
+.form label {
+  display: block;
+  margin-bottom: 10px;
+  color: #57a578;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* INPUTS */
+
+.form input,
+.form textarea,
+.form select {
+  width: 100%;
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 2px solid #ccebd5;
+  margin-bottom: 22px;
+  font-size: 16px;
+  background: #f8fffa;
+  outline: none;
+  transition: all 0.3s ease;
+  color: #355e3b;
+}
+
+.form textarea {
+  min-height: 140px;
+  resize: none;
+}
+
+.form input:focus,
+.form textarea:focus,
+.form select:focus {
+  border-color: #7bcf9c;
+  box-shadow: 0 0 0 4px rgba(123, 207, 156, 0.2);
+}
+
+/* BOTÓN */
+
+.form button {
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #8fd3a8, #6fcf97);
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(111, 207, 151, 0.25);
+}
+
+/* =========================
+   LISTA DE RETOS
+========================= */
+
+.list {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 35px;
+  border-radius: 30px;
+  min-height: 400px;
+  box-shadow: 0 12px 30px rgba(111, 207, 151, 0.18);
+  margin-bottom: 35px;
+}
+
+.challenge-card {
+  background: #f8fffa;
+  border: 2px solid #d7f3df;
+  border-radius: 22px;
+  padding: 22px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.challenge-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(111, 207, 151, 0.18);
+}
+
+.challenge-card h3 {
+  color: #2f6d4f;
+  margin-bottom: 10px;
+}
+
+.challenge-card p {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* =========================
+   CHAT
+========================= */
+
+.chat-container {
+  background: #dff5e5;
+  border-radius: 30px;
+  padding: 35px;
+  box-shadow: 0 12px 30px rgba(111, 207, 151, 0.18);
+  margin-top: 35px;
+}
+
+.chat-container h2 {
+  color: #57a578;
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+/* INFO USUARIO */
+
+.user-info {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.user-info input {
+  flex: 1;
+}
+
+/* INPUTS CHAT */
+
+.user-info input,
+.chat-input input {
+  border-radius: 18px;
+  border: 2px solid #ccebd5;
+  background: #f8fffa;
+  padding: 14px 18px;
+  color: #355e3b;
+  outline: none;
+  font-size: 15px;
+}
+
+.user-info input:focus,
+.chat-input input:focus {
+  border-color: #7bcf9c;
+  box-shadow: 0 0 0 4px rgba(123, 207, 156, 0.2);
+}
+
+/* INPUT + BOTÓN */
+
+.chat-input {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.chat-input input {
+  flex: 1;
+}
+
+.chat-input button {
+  background: linear-gradient(90deg, #8fd3a8, #6fcf97);
+  border: none;
+  border-radius: 18px;
+  color: white;
+  font-weight: bold;
+  padding: 14px 28px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.chat-input button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(111, 207, 151, 0.25);
+}
+
+/* MENSAJES */
+
+.chat-messages {
+  background: linear-gradient(180deg, #7bcf9c, #6fcf97);
+  border-radius: 25px;
+  padding: 20px;
+  min-height: 320px;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.message {
+  background: rgba(255, 255, 255, 0.96);
+  padding: 16px 18px;
+  border-radius: 18px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.message strong {
+  color: #2d563d;
+}
+
+.message span {
+  color: #7ca98b;
+  font-size: 13px;
+}
+
+.message p {
+  color: #355e3b;
+  line-height: 1.4;
+}
+
+/* =========================
+   MODAL
+========================= */
+
+.modal-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.25);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal {
+  background: white;
+  padding: 30px;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  color: #3f8f61;
+  min-width: 320px;
+}
+
+.modal h3 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.modal button {
+  background: #6fcf97;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.modal button:hover {
+  background: #57b67d;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 34px;
+  }
+
+  .header p {
+    font-size: 16px;
+  }
+
+  .form,
+  .list,
+  .chat-container {
+    padding: 22px;
+  }
+
+  .form h2,
+  .list h2,
+  .chat-container h2 {
+    font-size: 28px;
+  }
+
+  .user-info,
+  .chat-input {
+    flex-direction: column;
+  }
+
+  .chat-input button {
+    width: 100%;
+  }
+}
